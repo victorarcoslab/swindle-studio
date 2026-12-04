@@ -1,5 +1,5 @@
 {
- "ativo": false,
+ "ativo": true,
  "publicar": false,
- "nota": "Swindle Street. ativo=false: rodadas agendadas não fazem nada. publicar=false: nada é postado (ensaio). Ligar só depois de: canal autorizado no YouTube, TikTok no Zernio e segredo ENV_FILES colado no repositório."
+ "nota": "Swindle Street. ENSAIO desde 2026-12-04: ativo=true roda as rodadas agendadas, publicar=false = nada vai ao ar (DRY_RUN). Ligar publicar só depois de conferir o ensaio."
 }
