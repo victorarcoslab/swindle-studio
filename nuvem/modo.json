@@ -1,5 +1,5 @@
 {
  "ativo": true,
- "publicar": false,
- "nota": "Swindle Street. ENSAIO desde 2026-12-04: ativo=true roda as rodadas agendadas, publicar=false = nada vai ao ar (DRY_RUN). Ligar publicar só depois de conferir o ensaio."
+ "publicar": true,
+ "nota": "Swindle Street. NO AR desde 2026-12-05 (ensaio: QA aprova vídeo a vídeo; reprovado é refeito e não vai ao ar). publicar=false volta para ensaio."
 }
