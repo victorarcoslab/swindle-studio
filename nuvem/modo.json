@@ -1,5 +1,8 @@
 {
  "ativo": true,
  "publicar": true,
- "nota": "Swindle Street. NO AR desde 2026-12-05 (ensaio: QA aprova vídeo a vídeo; reprovado é refeito e não vai ao ar). publicar=false volta para ensaio."
+ "nota": "Swindle Street. NO AR desde 2026-12-05 (ensaio: QA aprova vídeo a vídeo; reprovado é refeito e não vai ao ar). publicar=false volta para ensaio. 2026-12-05 (Victor: fazer o necessário para monetizar): reenvio=false (não repostar vídeo de 0 views como envio novo) e titulos=false (não trocar o título de vídeos no ar a cada 3 dias), porque upload repetido e metadado rotativo pesam contra o canal na revisão do YouTube; movimento=true liga movimento real dentro de cada tomada (movimento.py).",
+ "reenvio": false,
+ "titulos": false,
+ "movimento": true
 }
