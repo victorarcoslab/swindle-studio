@@ -1,0 +1,288 @@
+{
+ "topic": "Marketplace Advance Fee Scam",
+ "title": "The $900 Camera Trap: Why Sarah Didn't Pay to Hold It",
+ "character": "Sarah, graphic designer",
+ "retention_devices": "The peak occurs at beat 12 when the scammer instantly vanishes after Sarah sets a firm boundary.",
+ "beats": [
+  {
+   "say": "Sarah finds a professional $2,000 camera listed for just $900.",
+   "emotion": "excited",
+   "shot": {
+    "type": "chat",
+    "title": "Camera Deal",
+    "header": "Marketplace",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Pro Camera Kit. Mint condition. Only $900 for today."
+     }
+    ],
+    "banner": "New Marketplace Message",
+    "banner_sub": "From Mike: Still available?"
+   }
+  },
+  {
+   "say": "The seller, Mike, says he is moving and needs it gone.",
+   "emotion": "urgent",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Moving Deadline",
+    "name": "Mike",
+    "display": "06:30",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Flight at 10 AM",
+      "sub": "Everything must go now"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He warns that 3 other buyers are already asking for it.",
+   "emotion": "pressured",
+   "shot": {
+    "type": "chat",
+    "title": "Buyer Pressure",
+    "header": "Mike",
+    "messages": [
+     {
+      "from": "me",
+      "text": "I can come see it tomorrow morning?"
+     },
+     {
+      "from": "them",
+      "text": "3 others want it. First to pay gets it."
+     }
+    ],
+    "banner": "Typing...",
+    "banner_sub": "Mike is replying"
+   }
+  },
+  {
+   "say": "To secure the deal, Sarah must send a $200 deposit now.",
+   "emotion": "anxious",
+   "shot": {
+    "type": "phone",
+    "title": "Payment Request",
+    "header": "Sarah's Bank",
+    "big_label": "Balance",
+    "big_value": "$2,450",
+    "rows": [
+     {
+      "label": "Holding Fee",
+      "value": "-$200"
+     }
+    ],
+    "banner": "Send $200 to Mike?",
+    "banner_sub": "Instant transfer"
+   }
+  },
+  {
+   "say": "She calculates the $1,100 savings; it feels like a massive win.",
+   "emotion": "tempted",
+   "shot": {
+    "type": "bars",
+    "title": "PRICE\nCOMPARISON",
+    "subtitle": "Market value vs Sarah's deal",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Retail",
+      "value": 2000.0
+     },
+     {
+      "label": "Mike",
+      "value": 900.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Mike sends a photo of his license to prove he is real.",
+   "emotion": "reassured",
+   "shot": {
+    "type": "chat",
+    "title": "Trust Building",
+    "header": "Mike",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Look, I'm legit. Here is my ID for your peace of mind."
+     }
+    ],
+    "banner": "Image Attached",
+    "banner_sub": "Drivers_License.jpg"
+   }
+  },
+  {
+   "say": "Sarah opens her banking app, ready to send the holding fee.",
+   "emotion": "decisive",
+   "shot": {
+    "type": "phone",
+    "title": "Transfer Ready",
+    "header": "Payment App",
+    "big_label": "Amount",
+    "big_value": "$200",
+    "rows": [
+     {
+      "label": "Recipient",
+      "value": "Mike_Gear"
+     },
+     {
+      "label": "Note",
+      "value": "Deposit"
+     }
+    ],
+    "banner": "Confirm Transfer",
+    "banner_sub": "Funds cannot be reversed"
+   }
+  },
+  {
+   "say": "But her gut twists; why pay for something she has not seen?",
+   "emotion": "suspicious",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Wait a minute.",
+     "Is this real?",
+     "Too good to be"
+    ],
+    "highlight": "real"
+   }
+  },
+  {
+   "say": "This is the Advance Fee Scam, designed to trigger your FOMO.",
+   "emotion": "analytical",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "MARKETPLACE",
+      "ADVANCE FEE",
+      "SCAMS RISE"
+     ],
+     "circle": "ADVANCE FEE",
+     "sub": "Scammers use stolen IDs and fake urgency to steal deposits."
+    }
+   }
+  },
+  {
+   "say": "Official marketplace rules warn: never pay before a physical inspection.",
+   "emotion": "cautious",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Safety Checklist",
+    "name": "Sarah",
+    "display": "Rule 1: No upfront payments.",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Verify Item",
+      "sub": "Check condition in person"
+     },
+     {
+      "label": "Public Place",
+      "sub": "Meet at a police station"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sarah tells Mike she will pay the full $900 in person.",
+   "emotion": "confident",
+   "shot": {
+    "type": "chat",
+    "title": "The Boundary",
+    "header": "Mike",
+    "messages": [
+     {
+      "from": "me",
+      "text": "I don't do deposits. See you with $900 cash tomorrow."
+     }
+    ],
+    "banner": "Message Sent",
+    "banner_sub": "Read 12:45 PM"
+   }
+  },
+  {
+   "say": "Mike blocks her immediately, and the entire listing simply vanishes.",
+   "emotion": "shocked",
+   "shot": {
+    "type": "phone",
+    "title": "Listing Gone",
+    "header": "Marketplace",
+    "big_label": "Error",
+    "big_value": "404",
+    "rows": [
+     {
+      "label": "Status",
+      "value": "Unavailable"
+     },
+     {
+      "label": "Seller",
+      "value": "Deactivated"
+     }
+    ],
+    "banner": "User Not Found",
+    "banner_sub": "This conversation has ended"
+   }
+  },
+  {
+   "say": "If she had sent that money, her $200 would be gone.",
+   "emotion": "relieved",
+   "shot": {
+    "type": "receipt",
+    "store": "Scam Loss",
+    "items": [
+     {
+      "label": "Deposit",
+      "value": "$200.00"
+     },
+     {
+      "label": "Refund",
+      "value": "$0.00"
+     }
+    ],
+    "total_label": "LOST",
+    "total_value": "$200"
+   }
+  },
+  {
+   "say": "Sarah reports the fake profile to the platform's security team.",
+   "emotion": "protective",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "Report Filed",
+    "name": "Security",
+    "display": "Fraud",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "ID Reported",
+      "sub": "Stolen credentials used"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If you haven't touched it, never pay to hold it.",
+   "emotion": "wise",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "No Inspection,",
+     "No Deposit.",
+     "Stay Safe."
+    ],
+    "highlight": "Inspection"
+   }
+  }
+ ],
+ "words": 162,
+ "angulo": "a rental or marketplace deal where a deposit is asked before the character has seen the thing"
+}

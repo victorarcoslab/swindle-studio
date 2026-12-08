@@ -1,0 +1,315 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 62.955,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.66,
+   "spec": {
+    "type": "chat",
+    "title": "Hiring Update",
+    "header": "Recruiter",
+    "messages": [
+     {
+      "from": "them",
+      "text": "You're hired! Remote position at £40/hr."
+     },
+     {
+      "from": "me",
+      "text": "That is amazing news! Thank you so much."
+     }
+    ],
+    "banner": "New Message",
+    "banner_sub": "Employment Contract Attached",
+    "frames": 112,
+    "seed": 43
+   }
+  },
+  {
+   "i": 1,
+   "start": 4.66,
+   "end": 9.486,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "The Cheque",
+    "name": "Leo",
+    "display": "$0",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Priority Mail",
+      "sub": "Next-day delivery"
+     },
+     {
+      "label": "Contents",
+      "sub": "One cheque for £4,500"
+     }
+    ],
+    "frames": 116,
+    "seed": 44
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.486,
+   "end": 14.928,
+   "spec": {
+    "type": "phone",
+    "title": "Bank Account",
+    "header": "Current Account",
+    "big_label": "Balance",
+    "big_value": "£4,500",
+    "rows": [
+     {
+      "label": "Cheque Deposit",
+      "value": "+£4,500"
+     }
+    ],
+    "banner": "Funds Available",
+    "banner_sub": "Deposit processed",
+    "frames": 131,
+    "seed": 43
+   }
+  },
+  {
+   "i": 3,
+   "start": 14.928,
+   "end": 18.531,
+   "spec": {
+    "type": "chat",
+    "title": "Onboarding",
+    "header": "Manager",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Check deposited? Use our vendor for the Mac."
+     },
+     {
+      "from": "me",
+      "text": "I see the funds. Sending order now."
+     }
+    ],
+    "banner": "New Message",
+    "banner_sub": "Equipment list attached",
+    "frames": 86,
+    "seed": 43
+   }
+  },
+  {
+   "i": 4,
+   "start": 18.531,
+   "end": 23.272,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Work Notes",
+    "name": "Leo",
+    "display": "Wire £3,000 to Tech Supply Ltd",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Transfer Task",
+      "sub": "Urgent vendor payment"
+     },
+     {
+      "label": "Amount",
+      "sub": "£3,000 exactly"
+     }
+    ],
+    "frames": 114,
+    "seed": 47
+   }
+  },
+  {
+   "i": 5,
+   "start": 23.272,
+   "end": 29.23,
+   "spec": {
+    "type": "receipt",
+    "store": "Global Tech",
+    "items": [
+     {
+      "label": "Work Laptop",
+      "value": "£2,100"
+     },
+     {
+      "label": "Pro Monitor",
+      "value": "£900"
+     }
+    ],
+    "total_label": "Total",
+    "total_value": "£3,000",
+    "frames": 143,
+    "seed": 43
+   }
+  },
+  {
+   "i": 6,
+   "start": 29.23,
+   "end": 33.146,
+   "spec": {
+    "type": "bars",
+    "title": "ACCOUNT\nCHANGES",
+    "subtitle": "Leo's daily balance",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Day 1",
+      "value": 4500.0
+     },
+     {
+      "label": "Day 6",
+      "value": 3000.0
+     }
+    ],
+    "hero": 1,
+    "frames": 94,
+    "seed": 43
+   }
+  },
+  {
+   "i": 7,
+   "start": 33.146,
+   "end": 38.279,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "JOB SCAMS",
+      "USING FAKE",
+      "CHEQUES"
+     ],
+     "circle": "FAKE",
+     "sub": "Fraudsters use counterfeit cheques to trick job seekers into paying."
+    },
+    "frames": 123,
+    "seed": 43
+   }
+  },
+  {
+   "i": 8,
+   "start": 38.279,
+   "end": 42.918,
+   "spec": {
+    "type": "phone",
+    "title": "Account Overdrawn",
+    "header": "Current Account",
+    "big_label": "Balance",
+    "big_value": "-£3,000",
+    "rows": [
+     {
+      "label": "Vendor Pay",
+      "value": "-£3,000"
+     },
+     {
+      "label": "Cheque Return",
+      "value": "-£4,500"
+     }
+    ],
+    "banner": "Overdraft Alert",
+    "banner_sub": "Immediate payment required",
+    "frames": 111,
+    "seed": 43
+   }
+  },
+  {
+   "i": 9,
+   "start": 42.918,
+   "end": 46.859,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Fake Cheque",
+     "Job Scam"
+    ],
+    "highlight": "Scam",
+    "frames": 95,
+    "seed": 43
+   }
+  },
+  {
+   "i": 10,
+   "start": 46.859,
+   "end": 50.924,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Clearing Time",
+    "name": "Leo",
+    "display": "5:00",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Wait Time",
+      "sub": "Standard 5 business days"
+     },
+     {
+      "label": "Risk Period",
+      "sub": "Cheque can still bounce"
+     }
+    ],
+    "frames": 98,
+    "seed": 53
+   }
+  },
+  {
+   "i": 11,
+   "start": 50.924,
+   "end": 54.725,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Don't Send",
+     "Money Back"
+    ],
+    "highlight": "Back",
+    "frames": 91,
+    "seed": 43
+   }
+  },
+  {
+   "i": 12,
+   "start": 54.725,
+   "end": 58.239,
+   "spec": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Total Loss",
+    "name": "Leo",
+    "display": "3,000",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Bank Debt",
+      "sub": "Account deficit"
+     },
+     {
+      "label": "Next Step",
+      "sub": "Contact Action Fraud"
+     }
+    ],
+    "frames": 84,
+    "seed": 55
+   }
+  },
+  {
+   "i": 13,
+   "start": 58.239,
+   "end": 62.955,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Real Work",
+     "Starts First"
+    ],
+    "highlight": "First",
+    "frames": 113,
+    "seed": 43
+   }
+  }
+ ]
+}

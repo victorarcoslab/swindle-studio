@@ -1,0 +1,331 @@
+{
+ "day": "2026-12-09",
+ "slot": 3,
+ "fps": 24,
+ "total": 62.924,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 6.095,
+   "spec": {
+    "type": "chat",
+    "title": "Camera Deal",
+    "header": "Marketplace",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Pro Camera Kit. Mint condition. Only $900 for today."
+     }
+    ],
+    "banner": "New Marketplace Message",
+    "banner_sub": "From Mike: Still available?",
+    "frames": 146,
+    "seed": 167
+   }
+  },
+  {
+   "i": 1,
+   "start": 6.095,
+   "end": 9.116,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Moving Deadline",
+    "name": "Mike",
+    "display": "06:30",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Flight at 10 AM",
+      "sub": "Everything must go now"
+     }
+    ],
+    "frames": 73,
+    "seed": 168
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.116,
+   "end": 12.792,
+   "spec": {
+    "type": "chat",
+    "title": "Buyer Pressure",
+    "header": "Mike",
+    "messages": [
+     {
+      "from": "me",
+      "text": "I can come see it tomorrow morning?"
+     },
+     {
+      "from": "them",
+      "text": "3 others want it. First to pay gets it."
+     }
+    ],
+    "banner": "Typing...",
+    "banner_sub": "Mike is replying",
+    "frames": 88,
+    "seed": 167
+   }
+  },
+  {
+   "i": 3,
+   "start": 12.792,
+   "end": 17.262,
+   "spec": {
+    "type": "phone",
+    "title": "Payment Request",
+    "header": "Sarah's Bank",
+    "big_label": "Balance",
+    "big_value": "$2,450",
+    "rows": [
+     {
+      "label": "Holding Fee",
+      "value": "-$200"
+     }
+    ],
+    "banner": "Send $200 to Mike?",
+    "banner_sub": "Instant transfer",
+    "frames": 107,
+    "seed": 167
+   }
+  },
+  {
+   "i": 4,
+   "start": 17.262,
+   "end": 23.13,
+   "spec": {
+    "type": "bars",
+    "title": "PRICE\nCOMPARISON",
+    "subtitle": "Market value vs Sarah's deal",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Retail",
+      "value": 2000.0
+     },
+     {
+      "label": "Mike",
+      "value": 900.0
+     }
+    ],
+    "hero": 1,
+    "frames": 141,
+    "seed": 167
+   }
+  },
+  {
+   "i": 5,
+   "start": 23.13,
+   "end": 26.576,
+   "spec": {
+    "type": "chat",
+    "title": "Trust Building",
+    "header": "Mike",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Look, I'm legit. Here is my ID for your peace of mind."
+     }
+    ],
+    "banner": "Image Attached",
+    "banner_sub": "Drivers_License.jpg",
+    "frames": 83,
+    "seed": 167
+   }
+  },
+  {
+   "i": 6,
+   "start": 26.576,
+   "end": 30.088,
+   "spec": {
+    "type": "phone",
+    "title": "Transfer Ready",
+    "header": "Payment App",
+    "big_label": "Amount",
+    "big_value": "$200",
+    "rows": [
+     {
+      "label": "Recipient",
+      "value": "Mike_Gear"
+     },
+     {
+      "label": "Note",
+      "value": "Deposit"
+     }
+    ],
+    "banner": "Confirm Transfer",
+    "banner_sub": "Funds cannot be reversed",
+    "frames": 84,
+    "seed": 167
+   }
+  },
+  {
+   "i": 7,
+   "start": 30.088,
+   "end": 33.702,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Wait a minute.",
+     "Is this real?",
+     "Too good to be"
+    ],
+    "highlight": "real",
+    "frames": 87,
+    "seed": 167
+   }
+  },
+  {
+   "i": 8,
+   "start": 33.702,
+   "end": 37.497,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "MARKETPLACE",
+      "ADVANCE FEE",
+      "SCAMS RISE"
+     ],
+     "circle": "ADVANCE FEE",
+     "sub": "Scammers use stolen IDs and fake urgency to steal deposits."
+    },
+    "frames": 91,
+    "seed": 167
+   }
+  },
+  {
+   "i": 9,
+   "start": 37.497,
+   "end": 42.668,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Safety Checklist",
+    "name": "Sarah",
+    "display": "Rule 1: No upfront payments.",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Verify Item",
+      "sub": "Check condition in person"
+     },
+     {
+      "label": "Public Place",
+      "sub": "Meet at a police station"
+     }
+    ],
+    "frames": 124,
+    "seed": 176
+   }
+  },
+  {
+   "i": 10,
+   "start": 42.668,
+   "end": 46.962,
+   "spec": {
+    "type": "chat",
+    "title": "The Boundary",
+    "header": "Mike",
+    "messages": [
+     {
+      "from": "me",
+      "text": "I don't do deposits. See you with $900 cash tomorrow."
+     }
+    ],
+    "banner": "Message Sent",
+    "banner_sub": "Read 12:45 PM",
+    "frames": 103,
+    "seed": 167
+   }
+  },
+  {
+   "i": 11,
+   "start": 46.962,
+   "end": 51.226,
+   "spec": {
+    "type": "phone",
+    "title": "Listing Gone",
+    "header": "Marketplace",
+    "big_label": "Error",
+    "big_value": "404",
+    "rows": [
+     {
+      "label": "Status",
+      "value": "Unavailable"
+     },
+     {
+      "label": "Seller",
+      "value": "Deactivated"
+     }
+    ],
+    "banner": "User Not Found",
+    "banner_sub": "This conversation has ended",
+    "frames": 102,
+    "seed": 167
+   }
+  },
+  {
+   "i": 12,
+   "start": 51.226,
+   "end": 55.054,
+   "spec": {
+    "type": "receipt",
+    "store": "Scam Loss",
+    "items": [
+     {
+      "label": "Deposit",
+      "value": "$200.00"
+     },
+     {
+      "label": "Refund",
+      "value": "$0.00"
+     }
+    ],
+    "total_label": "LOST",
+    "total_value": "$200",
+    "frames": 92,
+    "seed": 167
+   }
+  },
+  {
+   "i": 13,
+   "start": 55.054,
+   "end": 59.095,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "Report Filed",
+    "name": "Security",
+    "display": "Fraud",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "ID Reported",
+      "sub": "Stolen credentials used"
+     }
+    ],
+    "frames": 97,
+    "seed": 180
+   }
+  },
+  {
+   "i": 14,
+   "start": 59.095,
+   "end": 62.924,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "No Inspection,",
+     "No Deposit.",
+     "Stay Safe."
+    ],
+    "highlight": "Inspection",
+    "frames": 92,
+    "seed": 167
+   }
+  }
+ ]
+}

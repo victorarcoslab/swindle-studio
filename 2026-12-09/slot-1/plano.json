@@ -2,321 +2,304 @@
  "day": "2026-12-09",
  "slot": 1,
  "fps": 24,
- "total": 63.187,
+ "total": 64.302,
  "shots": [
   {
    "i": 0,
    "start": 0.0,
-   "end": 2.903,
+   "end": 4.438,
    "spec": {
-    "type": "chat",
-    "title": "Fraud Alert",
-    "header": "Bank Security",
-    "messages": [
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Early Alert",
+    "name": "Leo",
+    "display": "6:40",
+    "fill": 0.3,
+    "callouts": [
      {
-      "from": "them",
-      "text": "Did you authorize $1,000 to TechStore?"
-     },
-     {
-      "from": "me",
-      "text": "No, I did not!"
+      "label": "Login Alert",
+      "sub": "Unknown device detected"
      }
     ],
-    "banner": "Incoming Call",
-    "banner_sub": "Bank Fraud Desk",
-    "frames": 70,
-    "seed": 0
-   }
-  },
-  {
-   "i": 1,
-   "start": 2.903,
-   "end": 7.675,
-   "spec": {
-    "type": "phone",
-    "title": "Incoming Call",
-    "header": "Bank Support",
-    "big_label": "FLAGGED ITEM",
-    "big_value": "$1,000",
-    "rows": [
-     {
-      "label": "Status",
-      "value": "Pending"
-     },
-     {
-      "label": "Merchant",
-      "value": "TechStore"
-     }
-    ],
-    "banner": "Caller ID Verified",
-    "banner_sub": "Fraud Prevention Desk",
-    "frames": 115,
-    "seed": 0
-   }
-  },
-  {
-   "i": 2,
-   "start": 7.675,
-   "end": 12.143,
-   "spec": {
-    "type": "quote",
-    "lines": [
-     "YOUR ACCOUNT",
-     "IS UNDER",
-     "ACTIVE ATTACK"
-    ],
-    "highlight": "ATTACK",
     "frames": 107,
     "seed": 0
    }
   },
   {
-   "i": 3,
-   "start": 12.143,
-   "end": 16.402,
+   "i": 1,
+   "start": 4.438,
+   "end": 10.422,
    "spec": {
-    "type": "objeto",
-    "object": "alarm_clock",
-    "title": "Countdown Timer",
-    "name": "Leo",
-    "display": "05:00",
-    "fill": 0.8,
-    "callouts": [
+    "type": "chat",
+    "title": "Security Text",
+    "header": "Bank Security",
+    "messages": [
      {
-      "label": "Time Limit",
-      "sub": "5 minutes remaining"
+      "from": "them",
+      "text": "Did you authorize a $2,100 payment?"
      },
      {
-      "label": "Transfer Goal",
-      "sub": "$4,200 to safe vault"
+      "from": "me",
+      "text": "No! Who is this?"
      }
     ],
-    "frames": 102,
-    "seed": 3
+    "banner": "Urgent",
+    "banner_sub": "Reply YES or NO",
+    "frames": 144,
+    "seed": 0
+   }
+  },
+  {
+   "i": 2,
+   "start": 10.422,
+   "end": 15.264,
+   "spec": {
+    "type": "phone",
+    "title": "Bank App",
+    "header": "Leo's Account",
+    "big_label": "Balance",
+    "big_value": "$4,600",
+    "rows": [
+     {
+      "label": "Savings",
+      "value": "$4,600"
+     },
+     {
+      "label": "Checking",
+      "value": "$0"
+     }
+    ],
+    "banner": "Incoming Call",
+    "banner_sub": "Bank Security Dept",
+    "frames": 116,
+    "seed": 0
+   }
+  },
+  {
+   "i": 3,
+   "start": 15.264,
+   "end": 20.379,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "HE SOUNDED",
+     "SO HELPFUL",
+     "AND CALM"
+    ],
+    "highlight": "HELPFUL",
+    "frames": 123,
+    "seed": 0
    }
   },
   {
    "i": 4,
-   "start": 16.402,
-   "end": 21.708,
+   "start": 20.379,
+   "end": 25.8,
    "spec": {
     "type": "news",
     "paper": {
      "headline": [
-      "CALLERS USE",
-      "STOLEN DATA",
-      "TO SEEM REAL"
+      "BANK SYSTEMS",
+      "UNDER ATTACK",
+      "FUNDS AT RISK"
      ],
-     "circle": "STOLEN DATA",
-     "sub": "Scammers read leaked personal information to build credibility."
+     "circle": "ATTACK",
+     "sub": "Reports of widespread unauthorized account access"
     },
-    "frames": 127,
+    "frames": 130,
     "seed": 0
    }
   },
   {
    "i": 5,
-   "start": 21.708,
-   "end": 26.784,
+   "start": 25.8,
+   "end": 29.638,
    "spec": {
-    "type": "receipt",
-    "store": "Safe Transfer",
-    "items": [
+    "type": "objeto",
+    "object": "notebook",
+    "title": "The Solution",
+    "name": "Leo",
+    "display": "Move $4,600 to Safe Account",
+    "fill": 0.5,
+    "callouts": [
      {
-      "label": "Checking",
-      "value": "$4,200"
+      "label": "Account Number",
+      "sub": "Hold-9921-X"
      },
      {
-      "label": "Wire Fee",
-      "value": "$0.00"
-     },
-     {
-      "label": "Express Line",
-      "value": "$0.00"
+      "label": "Status",
+      "sub": "Encrypted Holding"
      }
     ],
-    "total_label": "TOTAL",
-    "total_value": "$4,200",
-    "frames": 122,
-    "seed": 0
+    "frames": 92,
+    "seed": 5
    }
   },
   {
    "i": 6,
-   "start": 26.784,
-   "end": 31.442,
+   "start": 29.638,
+   "end": 35.604,
    "spec": {
-    "type": "quote",
-    "lines": [
-     "REAL BANKS",
-     "NEVER MOVE",
-     "YOUR MONEY"
+    "type": "receipt",
+    "store": "Local Market",
+    "items": [
+     {
+      "label": "Groceries",
+      "value": "$44.00"
+     },
+     {
+      "label": "Sales Tax",
+      "value": "$8.00"
+     }
     ],
-    "highlight": "NEVER",
-    "frames": 112,
+    "total_label": "Total",
+    "total_value": "$52.00",
+    "frames": 143,
     "seed": 0
    }
   },
   {
    "i": 7,
-   "start": 31.442,
-   "end": 35.492,
+   "start": 35.604,
+   "end": 39.32,
    "spec": {
-    "type": "objeto",
-    "object": "notebook",
-    "title": "Red Flag Guide",
-    "name": "Leo",
-    "display": "Safe accounts are always fake",
-    "fill": 0.5,
-    "callouts": [
+    "type": "bars",
+    "title": "ACCOUNT\nEXPOSURE",
+    "subtitle": "Current risk level in USD",
+    "fmt": "${:,}",
+    "items": [
      {
-      "label": "Red Flag",
-      "sub": "Asking to move funds"
+      "label": "Threat",
+      "value": 2100.0
      },
      {
-      "label": "Reality",
-      "sub": "Banks freeze cards instead"
+      "label": "Total",
+      "value": 4600.0
      }
     ],
-    "frames": 97,
-    "seed": 7
+    "hero": 1,
+    "frames": 89,
+    "seed": 0
    }
   },
   {
    "i": 8,
-   "start": 35.492,
-   "end": 40.112,
-   "spec": {
-    "type": "bars",
-    "title": "SAFE ACCOUNT\nLOSSES",
-    "subtitle": "Annual losses in millions",
-    "fmt": "${:,}",
-    "items": [
-     {
-      "label": "2023",
-      "value": 28.0
-     },
-     {
-      "label": "2024",
-      "value": 35.0
-     },
-     {
-      "label": "2025",
-      "value": 42.0
-     }
-    ],
-    "hero": 2,
-    "frames": 111,
-    "seed": 0
-   }
-  },
-  {
-   "i": 9,
-   "start": 40.112,
-   "end": 45.573,
+   "start": 39.32,
+   "end": 43.409,
    "spec": {
     "type": "phone",
-    "title": "FTC Report",
-    "header": "Consumer Data",
-    "big_label": "STOLEN FUNDS",
-    "big_value": "$42M",
+    "title": "New Transfer",
+    "header": "Move Funds",
+    "big_label": "Amount",
+    "big_value": "$4,600",
     "rows": [
      {
-      "label": "Scam Category",
+      "label": "To",
       "value": "Safe"
      },
      {
-      "label": "Total Year",
-      "value": "2025"
+      "label": "Reference",
+      "value": "Security"
      }
     ],
-    "banner": "Official Data",
-    "banner_sub": "Federal Trade Commission",
-    "frames": 131,
-    "seed": 0
-   }
-  },
-  {
-   "i": 10,
-   "start": 45.573,
-   "end": 49.736,
-   "spec": {
-    "type": "objeto",
-    "object": "credit_card",
-    "title": "Debit Card",
-    "name": "Leo Vance",
-    "display": "CARD",
-    "fill": 1.0,
-    "callouts": [
-     {
-      "label": "Official Number",
-      "sub": "Printed on back of card"
-     },
-     {
-      "label": "Best Defense",
-      "sub": "Hang up and dial direct"
-     }
-    ],
-    "frames": 100,
-    "seed": 10
-   }
-  },
-  {
-   "i": 11,
-   "start": 49.736,
-   "end": 53.83,
-   "spec": {
-    "type": "chat",
-    "title": "Direct Hotline",
-    "header": "Real Bank",
-    "messages": [
-     {
-      "from": "me",
-      "text": "Did your team call me to transfer $4,200?"
-     },
-     {
-      "from": "them",
-      "text": "No. That was a scam. Your money is safe."
-     }
-    ],
-    "banner": "Verified Line",
-    "banner_sub": "Call Originated by Customer",
+    "banner": "CONFIRM?",
+    "banner_sub": "Irreversible action",
     "frames": 98,
     "seed": 0
    }
   },
   {
-   "i": 12,
-   "start": 53.83,
-   "end": 58.028,
+   "i": 9,
+   "start": 43.409,
+   "end": 47.597,
    "spec": {
-    "type": "news",
-    "paper": {
-     "headline": [
-      "VERIFY FIRST",
-      "DIAL DIRECT",
-      "SAVE SAVINGS"
-     ],
-     "circle": "DIAL DIRECT",
-     "sub": "Always end incoming security calls and call the back of your card."
-    },
+    "type": "quote",
+    "lines": [
+     "BANKS FREEZE",
+     "THE ACCOUNT",
+     "NOT THE MONEY"
+    ],
+    "highlight": "FREEZE",
     "frames": 101,
     "seed": 0
    }
   },
   {
+   "i": 10,
+   "start": 47.597,
+   "end": 52.432,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "BANK",
+      "IMPERSONATION",
+      "SCAMS"
+     ],
+     "circle": "IMPERSONATION",
+     "sub": "Scammers pose as fraud teams to trick victims"
+    },
+    "frames": 116,
+    "seed": 0
+   }
+  },
+  {
+   "i": 11,
+   "start": 52.432,
+   "end": 55.92,
+   "spec": {
+    "type": "objeto",
+    "object": "credit_card",
+    "title": "Direct Contact",
+    "name": "Leo",
+    "display": "Call Bank",
+    "fill": 0.9,
+    "callouts": [
+     {
+      "label": "Official Line",
+      "sub": "Number on card back"
+     }
+    ],
+    "frames": 84,
+    "seed": 11
+   }
+  },
+  {
+   "i": 12,
+   "start": 55.92,
+   "end": 59.702,
+   "spec": {
+    "type": "receipt",
+    "store": "Account Status",
+    "items": [
+     {
+      "label": "Rent Fund",
+      "value": "$1,600"
+     },
+     {
+      "label": "Savings",
+      "value": "$3,000"
+     }
+    ],
+    "total_label": "Balance",
+    "total_value": "$4,600",
+    "frames": 91,
+    "seed": 0
+   }
+  },
+  {
    "i": 13,
-   "start": 58.028,
-   "end": 63.187,
+   "start": 59.702,
+   "end": 64.302,
    "spec": {
     "type": "quote",
     "lines": [
-     "HANG UP AND",
-     "CALL THE NUMBER",
-     "ON YOUR CARD"
+     "NEVER MOVE",
+     "MONEY TO",
+     "KEEP IT SAFE"
     ],
-    "highlight": "CARD",
-    "frames": 124,
+    "highlight": "NEVER",
+    "frames": 110,
     "seed": 0
    }
   }

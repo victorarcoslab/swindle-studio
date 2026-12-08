@@ -1,0 +1,275 @@
+{
+ "topic": "Fake Cheque Job Scam",
+ "title": "The Remote Job Offer That Costs You £3,000",
+ "character": "Leo, Graphic Designer",
+ "retention_devices": "The peak is at beat 7 when the balance drops to a massive deficit, re-hooked by the mystery of the bouncing cheque.",
+ "beats": [
+  {
+   "say": "Leo just landed his dream remote design gig after months of searching.",
+   "emotion": "excited",
+   "shot": {
+    "type": "chat",
+    "title": "Hiring Update",
+    "header": "Recruiter",
+    "messages": [
+     {
+      "from": "them",
+      "text": "You're hired! Remote position at £40/hr."
+     },
+     {
+      "from": "me",
+      "text": "That is amazing news! Thank you so much."
+     }
+    ],
+    "banner": "New Message",
+    "banner_sub": "Employment Contract Attached"
+   }
+  },
+  {
+   "say": "They sent him a cheque for £4,500 to buy his home equipment.",
+   "emotion": "relieved",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "The Cheque",
+    "name": "Leo",
+    "display": "$0",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Priority Mail",
+      "sub": "Next-day delivery"
+     },
+     {
+      "label": "Contents",
+      "sub": "One cheque for £4,500"
+     }
+    ]
+   }
+  },
+  {
+   "say": "His bank app shows the full £4,500 is already there to spend.",
+   "emotion": "satisfied",
+   "shot": {
+    "type": "phone",
+    "title": "Bank Account",
+    "header": "Current Account",
+    "big_label": "Balance",
+    "big_value": "£4,500",
+    "rows": [
+     {
+      "label": "Cheque Deposit",
+      "value": "+£4,500"
+     }
+    ],
+    "banner": "Funds Available",
+    "banner_sub": "Deposit processed"
+   }
+  },
+  {
+   "say": "But his new boss says he must buy from their approved vendor.",
+   "emotion": "focused",
+   "shot": {
+    "type": "chat",
+    "title": "Onboarding",
+    "header": "Manager",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Check deposited? Use our vendor for the Mac."
+     },
+     {
+      "from": "me",
+      "text": "I see the funds. Sending order now."
+     }
+    ],
+    "banner": "New Message",
+    "banner_sub": "Equipment list attached"
+   }
+  },
+  {
+   "say": "They instruct Leo to wire £3,000 to that vendor immediately.",
+   "emotion": "determined",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Work Notes",
+    "name": "Leo",
+    "display": "Wire £3,000 to Tech Supply Ltd",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Transfer Task",
+      "sub": "Urgent vendor payment"
+     },
+     {
+      "label": "Amount",
+      "sub": "£3,000 exactly"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Leo sends the £3,000, feeling like a professional and productive new employee.",
+   "emotion": "proud",
+   "shot": {
+    "type": "receipt",
+    "store": "Global Tech",
+    "items": [
+     {
+      "label": "Work Laptop",
+      "value": "£2,100"
+     },
+     {
+      "label": "Pro Monitor",
+      "value": "£900"
+     }
+    ],
+    "total_label": "Total",
+    "total_value": "£3,000"
+   }
+  },
+  {
+   "say": "Five days later, Leo checks his account and sees a massive hole.",
+   "emotion": "shocked",
+   "shot": {
+    "type": "bars",
+    "title": "ACCOUNT\nCHANGES",
+    "subtitle": "Leo's daily balance",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Day 1",
+      "value": 4500.0
+     },
+     {
+      "label": "Day 6",
+      "value": 3000.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "The £4,500 cheque was a total fake and it finally bounced.",
+   "emotion": "angry",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "JOB SCAMS",
+      "USING FAKE",
+      "CHEQUES"
+     ],
+     "circle": "FAKE",
+     "sub": "Fraudsters use counterfeit cheques to trick job seekers into paying."
+    }
+   }
+  },
+  {
+   "say": "The bank removes the credit, leaving Leo with a £3,000 debt.",
+   "emotion": "sad",
+   "shot": {
+    "type": "phone",
+    "title": "Account Overdrawn",
+    "header": "Current Account",
+    "big_label": "Balance",
+    "big_value": "-£3,000",
+    "rows": [
+     {
+      "label": "Vendor Pay",
+      "value": "-£3,000"
+     },
+     {
+      "label": "Cheque Return",
+      "value": "-£4,500"
+     }
+    ],
+    "banner": "Overdraft Alert",
+    "banner_sub": "Immediate payment required"
+   }
+  },
+  {
+   "say": "This is the Fake Cheque Scam, a trap that targets job seekers.",
+   "emotion": "serious",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Fake Cheque",
+     "Job Scam"
+    ],
+    "highlight": "Scam"
+   }
+  },
+  {
+   "say": "Banks make funds available quickly, but cheques take days to clear.",
+   "emotion": "informative",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Clearing Time",
+    "name": "Leo",
+    "display": "5:00",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Wait Time",
+      "sub": "Standard 5 business days"
+     },
+     {
+      "label": "Risk Period",
+      "sub": "Cheque can still bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If an employer sends money and asks for some back, hang up.",
+   "emotion": "calm",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Don't Send",
+     "Money Back"
+    ],
+    "highlight": "Back"
+   }
+  },
+  {
+   "say": "Call your bank at once and report the crime to Action Fraud.",
+   "emotion": "resolute",
+   "shot": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Total Loss",
+    "name": "Leo",
+    "display": "3,000",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Bank Debt",
+      "sub": "Account deficit"
+     },
+     {
+      "label": "Next Step",
+      "sub": "Contact Action Fraud"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Real companies will never pay you before you have even started.",
+   "emotion": "wry",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Real Work",
+     "Starts First"
+    ],
+    "highlight": "First"
+   }
+  }
+ ],
+ "words": 162,
+ "angulo": "a job offer that pays first with a cheque and asks for part of it back (overpayment, fake cheque)"
+}
