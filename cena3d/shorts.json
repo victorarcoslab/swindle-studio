@@ -1,0 +1,60 @@
+{
+ "ativo": true,
+ "canal": "Swindle Street",
+ "voz": "am_puck",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "14:40",
+  "18:40",
+  "22:40"
+ ],
+ "tipos": [
+  "chat",
+  "phone",
+  "objeto",
+  "news",
+  "receipt",
+  "quote",
+  "bars"
+ ],
+ "objetos": [
+  "credit_card",
+  "envelope",
+  "paycheck",
+  "alarm_clock",
+  "notebook",
+  "calculator"
+ ],
+ "estilo": "You write for \"Swindle Street\", an English YouTube channel that teaches people to spot scams through STORIES about fictional ordinary people who run into a realistic con (a call from \"the bank's fraud team\", a fake job offer, a rental deposit, a romance scam, a marketplace overpayment). Audience: US/UK adults 18-55. Tone: sharp, calm, a little wry, on the victim's side, never mocking, never hype. Each Short is ONE complete story told from the target's side: we feel why the con works first (the pressure, the politeness, the detail that sounded right), then the narrator freezes on the red flags (one scam type only), names the scam the way official consumer-protection sources name it, and shows the one move that breaks it. Sometimes the character gets out in time, sometimes not; when they lose, show the right next steps (call the bank at once, report to the consumer protection agency or the police) without promising the money comes back. Rules: fictional composite characters only (first names; never accuse a real person or company; banks, apps and stores only as generic categories); never give anything a scammer could reuse (no working scripts, tools, sites, templates, laundering details); never blame or mock the victim; every statistic, law, agency or number must be real, correct and internally consistent (where a \"numbers\" field is asked, put the key facts there: ages, dates, amounts, any official source used); never recommend \"fund recovery\" services; this is NOT a shock or true-crime channel: no \"N scams\" lists, no graphic violence, no self-harm, no contempt for any group or nationality, no politics; educational, advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, the exact moment the con reaches the character (a message, a call, a payment request), and its\n  shot is \"chat\", \"phone\", \"objeto\" or \"news\" (never \"quote\").\n- One fictional character with a first name and a job. Plain everyday words. Use \"chat\" for the scammer's messages and the character's replies (the scammer's header is a generic role like \"Bank Security\", \"Recruiter\", \"Landlord\", never a real company), \"phone\" for an app or banking screen, \"receipt\" for the money that left, \"objeto\" for the physical thing in the story\n  (credit_card, envelope for a letter or cash, paycheck for a fake cheque, alarm_clock for the deadline pressure, notebook for the red flags the character lists, calculator for the total lost).\n- Use \"bars\" at most once, only for amounts or counts the narration says.",
+ "regra_conteudo": "- One scam type only, named the way official consumer-protection agencies name it. Show the red flags and the one move that breaks it. Nothing a scammer could reuse: no working scripts, sites, tools or templates. Never mock the victim, never promise the money comes back, no real companies or banks.",
+ "regra_titulo": "curiosity about the message or call and the red flag, never mocking the victim",
+ "gancho_objeto": "credit_card",
+ "gancho_display": "$0",
+ "hashtags": "#shorts #scamawareness #fraud",
+ "tags_reserva": [
+  "scam awareness",
+  "fraud prevention",
+  "scams"
+ ],
+ "tiktok_tags": "#scam #scamawareness #fraud #fyp",
+ "proibido": [
+  "fund recovery",
+  "recover your money guaranteed",
+  "how to scam",
+  "so stupid",
+  "so dumb",
+  "deserved it"
+ ],
+ "aviso": "This video is for education and entertainment only and is not legal or financial advice. The characters and events are fictional composites. Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "a call or text from a fake bank fraud team asking the character to move money to a safe account",
+  "a job offer that pays first with a cheque and asks for part of it back (overpayment, fake cheque)",
+  "a rental or marketplace deal where a deposit is asked before the character has seen the thing",
+  "a romance or friendship online that slowly turns into a request for money",
+  "a parcel, toll or tax message with a link and a small fee (phishing, smishing)",
+  "a relative in trouble who needs money right now from a new number (impersonation, family emergency scam)",
+  "an investment or prize that needs a fee to unlock, and the pressure not to tell anyone"
+ ],
+ "sem_dinheiro": false
+}
