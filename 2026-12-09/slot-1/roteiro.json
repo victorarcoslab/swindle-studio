@@ -1,0 +1,284 @@
+{
+ "topic": "Bank Safe Account Scam where fraudsters impersonate bank security to trick victims into moving money",
+ "title": "The Safe Account Trap That Drained Thousands",
+ "character": "Leo, freelance photographer",
+ "retention_devices": "Peak at Beat 10 ($42M stat). Re-hooks open at Beat 4 (urgent timer) and Beat 7 (sudden freeze on red flag).",
+ "beats": [
+  {
+   "say": "Leo gets a text about a thousand dollar charge.",
+   "emotion": "shock",
+   "shot": {
+    "type": "chat",
+    "title": "Fraud Alert",
+    "header": "Bank Security",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Did you authorize $1,000 to TechStore?"
+     },
+     {
+      "from": "me",
+      "text": "No, I did not!"
+     }
+    ],
+    "banner": "Incoming Call",
+    "banner_sub": "Bank Fraud Desk"
+   }
+  },
+  {
+   "say": "Seconds later his phone rings showing his bank's real customer service number.",
+   "emotion": "tension",
+   "shot": {
+    "type": "phone",
+    "title": "Incoming Call",
+    "header": "Bank Support",
+    "big_label": "FLAGGED ITEM",
+    "big_value": "$1,000",
+    "rows": [
+     {
+      "label": "Status",
+      "value": "Pending"
+     },
+     {
+      "label": "Merchant",
+      "value": "TechStore"
+     }
+    ],
+    "banner": "Caller ID Verified",
+    "banner_sub": "Fraud Prevention Desk"
+   }
+  },
+  {
+   "say": "A calm voice warns that criminals are actively draining his checking account.",
+   "emotion": "fear",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "YOUR ACCOUNT",
+     "IS UNDER",
+     "ACTIVE ATTACK"
+    ],
+    "highlight": "ATTACK"
+   }
+  },
+  {
+   "say": "The caller demands five minutes to move four thousand two hundred dollars.",
+   "emotion": "panic",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Countdown Timer",
+    "name": "Leo",
+    "display": "05:00",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Time Limit",
+      "sub": "5 minutes remaining"
+     },
+     {
+      "label": "Transfer Goal",
+      "sub": "$4,200 to safe vault"
+     }
+    ]
+   }
+  },
+  {
+   "say": "To gain trust, the caller confirms Leo's real home address and recent purchases.",
+   "emotion": "suspicion",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "CALLERS USE",
+      "STOLEN DATA",
+      "TO SEEM REAL"
+     ],
+     "circle": "STOLEN DATA",
+     "sub": "Scammers read leaked personal information to build credibility."
+    }
+   }
+  },
+  {
+   "say": "Terrified, Leo opens his banking app to initiate the requested wire transfer.",
+   "emotion": "hesitate",
+   "shot": {
+    "type": "receipt",
+    "store": "Safe Transfer",
+    "items": [
+     {
+      "label": "Checking",
+      "value": "$4,200"
+     },
+     {
+      "label": "Wire Fee",
+      "value": "$0.00"
+     },
+     {
+      "label": "Express Line",
+      "value": "$0.00"
+     }
+    ],
+    "total_label": "TOTAL",
+    "total_value": "$4,200"
+   }
+  },
+  {
+   "say": "Right before pressing send, Leo freezes on one critical financial rule.",
+   "emotion": "realization",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "REAL BANKS",
+     "NEVER MOVE",
+     "YOUR MONEY"
+    ],
+    "highlight": "NEVER"
+   }
+  },
+  {
+   "say": "No real bank will ever ask you to transfer funds to protect them.",
+   "emotion": "clarity",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Red Flag Guide",
+    "name": "Leo",
+    "display": "Safe accounts are always fake",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Red Flag",
+      "sub": "Asking to move funds"
+     },
+     {
+      "label": "Reality",
+      "sub": "Banks freeze cards instead"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Consumer protection agencies call this danger the Bank Safe Account Scam.",
+   "emotion": "focus",
+   "shot": {
+    "type": "bars",
+    "title": "SAFE ACCOUNT\nLOSSES",
+    "subtitle": "Annual losses in millions",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "2023",
+      "value": 28.0
+     },
+     {
+      "label": "2024",
+      "value": 35.0
+     },
+     {
+      "label": "2025",
+      "value": 42.0
+     }
+    ],
+    "hero": 2
+   }
+  },
+  {
+   "say": "Impersonators stole forty two million dollars using this exact tactic last year.",
+   "emotion": "outrage",
+   "shot": {
+    "type": "phone",
+    "title": "FTC Report",
+    "header": "Consumer Data",
+    "big_label": "STOLEN FUNDS",
+    "big_value": "$42M",
+    "rows": [
+     {
+      "label": "Scam Category",
+      "value": "Safe"
+     },
+     {
+      "label": "Total Year",
+      "value": "2025"
+     }
+    ],
+    "banner": "Official Data",
+    "banner_sub": "Federal Trade Commission"
+   }
+  },
+  {
+   "say": "Leo hangs up immediately and flips over his physical debit card.",
+   "emotion": "resolve",
+   "shot": {
+    "type": "objeto",
+    "object": "credit_card",
+    "title": "Debit Card",
+    "name": "Leo Vance",
+    "display": "CARD",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Official Number",
+      "sub": "Printed on back of card"
+     },
+     {
+      "label": "Best Defense",
+      "sub": "Hang up and dial direct"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He dials the customer service hotline printed directly on the back.",
+   "emotion": "action",
+   "shot": {
+    "type": "chat",
+    "title": "Direct Hotline",
+    "header": "Real Bank",
+    "messages": [
+     {
+      "from": "me",
+      "text": "Did your team call me to transfer $4,200?"
+     },
+     {
+      "from": "them",
+      "text": "No. That was a scam. Your money is safe."
+     }
+    ],
+    "banner": "Verified Line",
+    "banner_sub": "Call Originated by Customer"
+   }
+  },
+  {
+   "say": "The real bank confirms no call was made, keeping his funds secure.",
+   "emotion": "relief",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "VERIFY FIRST",
+      "DIAL DIRECT",
+      "SAVE SAVINGS"
+     ],
+     "circle": "DIAL DIRECT",
+     "sub": "Always end incoming security calls and call the back of your card."
+    }
+   }
+  },
+  {
+   "say": "One simple phone call saved four thousand two hundred dollars today.",
+   "emotion": "triumph",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "HANG UP AND",
+     "CALL THE NUMBER",
+     "ON YOUR CARD"
+    ],
+    "highlight": "CARD"
+   }
+  }
+ ],
+ "words": 162,
+ "angulo": "a call or text from a fake bank fraud team asking the character to move money to a safe account"
+}

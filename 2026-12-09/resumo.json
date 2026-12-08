@@ -1,0 +1,11 @@
+[
+ {
+  "slot": 1,
+  "ok": true,
+  "duracao": 63.21,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [28.0, 35.0, 42.0, 2023.0, 2024.0, 2025.0]"
+  ]
+ }
+]
