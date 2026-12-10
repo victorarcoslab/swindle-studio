@@ -32,6 +32,49 @@
   "#swindlestreet"
  ],
  "ideias": "Examples of the kind: the fake toll text, the grandparent scam, gift card refunds.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "am_fenrir",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#ECEEF2",
+   "wall": "#DFE3EA",
+   "floor": "#B9BFCB",
+   "capHi": "#FF5A4E",
+   "hair": "#1A1A1A",
+   "cap": "#D62839",
+   "pants": "#2A2A30",
+   "pantsShade": "#1F1F24",
+   "cyan": "#FF8A65"
+  },
+  "host": {
+   "hair": "cap"
+  },
+  "salas": [
+   "plain",
+   "window"
+  ],
+  "capY": 1420,
+  "acentos": [
+   {
+    "shirt": "#2B2B33",
+    "shirtShade": "#202027"
+   },
+   {
+    "shirt": "#3D4A5C",
+    "shirtShade": "#313C4B"
+   }
+  ],
+  "musica": {
+   "tipo": "tension",
+   "bpm": [
+    84,
+    92
+   ],
+   "tons": [
+    0,
+    -2,
+    2
+   ]
+  }
+ }
 }
