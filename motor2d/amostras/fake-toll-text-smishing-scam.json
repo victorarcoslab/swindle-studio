@@ -1,0 +1,332 @@
+{
+ "visual": {
+  "palette": {
+   "bg": "#ECEEF2",
+   "wall": "#DFE3EA",
+   "floor": "#B9BFCB",
+   "capHi": "#FF5A4E",
+   "hair": "#1A1A1A",
+   "cap": "#D62839",
+   "pants": "#2A2A30",
+   "pantsShade": "#1F1F24",
+   "cyan": "#FF8A65",
+   "shirt": "#2B2B33",
+   "shirtShade": "#202027"
+  },
+  "host": {
+   "hair": "cap",
+   "room": "plain"
+  },
+  "capY": 1420
+ },
+ "music": "bed",
+ "tom": 2,
+ "bpm": 92,
+ "title": "The Fake Toll Text Scam That Drains Your Bank Account",
+ "topic": "Fake Toll Text Smishing Scam",
+ "voice": "am_fenrir",
+ "description": "Scammers are sending fake toll road text messages claiming you owe small fees to trick you into entering card details. Learn how this smishing scam works and how to protect your personal money.",
+ "tags": [
+  "toll text scam",
+  "fake toll text",
+  "smishing scam",
+  "ezpass scam",
+  "sunpass scam",
+  "text scam",
+  "scam alert",
+  "cybersecurity",
+  "swindle street",
+  "identity theft"
+ ],
+ "speed": 0.92,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "sources": [
+  "Federal Trade Commission (FTC)",
+  "FBI Internet Crime Complaint Center (IC3)"
+ ],
+ "lines": [
+  {
+   "text": "Well, you get a text about an unpaid road toll.",
+   "caps": "WELL, YOU *GET | A *TEXT | ABOUT AN *UNPAID | ROAD *TOLL",
+   "scene": {
+    "type": "hook",
+    "prop": "phone",
+    "on": "toll",
+    "action": "show"
+   }
+  },
+  {
+   "text": "It claims you owe just five dollars.",
+   "caps": "IT *CLAIMS | YOU OWE *JUST | FIVE *DOLLARS",
+   "scene": {
+    "type": "phone",
+    "prop": "phone",
+    "on": "dollars",
+    "labels": [
+     "Unpaid Toll: $5.00",
+     "Pay Now To Avoid Fee"
+    ],
+    "label": "SMISHING"
+   }
+  },
+  {
+   "text": "So you click the link before penalties hit.",
+   "caps": "SO YOU *CLICK | THE *LINK | BEFORE PENALTIES *HIT",
+   "scene": {
+    "type": "danger",
+    "prop": "lock",
+    "on": "hit",
+    "label": "TRAP",
+    "crack": false
+   }
+  },
+  {
+   "text": "Which takes you to a fake payment site.",
+   "caps": "WHICH *TAKES YOU | TO A *FAKE | PAYMENT *SITE",
+   "scene": {
+    "type": "building",
+    "prop": "house",
+    "on": "site",
+    "label": "FAKE SITE",
+    "effect": "up"
+   }
+  },
+  {
+   "text": "But that is where the trap begins.",
+   "caps": "BUT *THAT IS | WHERE THE *TRAP | *BEGINS.",
+   "scene": {
+    "type": "react",
+    "prop": "phone",
+    "on": "trap",
+    "mood": "think",
+    "label": "WAIT!"
+   }
+  },
+  {
+   "text": "Because that page is built to steal.",
+   "caps": "BECAUSE THAT *PAGE | IS BUILT *TO | *STEAL.",
+   "scene": {
+    "type": "danger",
+    "prop": "mask",
+    "on": "steal",
+    "label": "EXPOSED",
+    "crack": true
+   }
+  },
+  {
+   "text": "First, you type in your credit card details.",
+   "caps": "FIRST, YOU *TYPE | IN YOUR *CREDIT | CARD *DETAILS",
+   "scene": {
+    "type": "clue",
+    "prop": "card",
+    "on": "card",
+    "label": "CARD DATA"
+   }
+  },
+  {
+   "text": "Next, they ask for your home address.",
+   "caps": "NEXT, THEY *ASK | FOR YOUR *HOME | *ADDRESS.",
+   "scene": {
+    "type": "travel",
+    "prop": "letter",
+    "on": "address",
+    "label": "PERSONAL INFO"
+   }
+  },
+  {
+   "text": "Then they instantly swipe five hundred dollars.",
+   "caps": "THEN THEY *INSTANTLY | SWIPE FIVE *HUNDRED | *DOLLARS.",
+   "scene": {
+    "type": "number",
+    "prop": "moneybag",
+    "on": "dollars",
+    "big": "$500",
+    "label": "STOLEN CASH"
+   }
+  },
+  {
+   "text": "But that is not even the strangest part.",
+   "caps": "BUT THAT *IS | NOT EVEN *THE | STRANGEST *PART",
+   "scene": {
+    "type": "react",
+    "on": "strangest",
+    "mood": "shock",
+    "label": "WHAT?"
+   }
+  },
+  {
+   "text": "The scammers do not just take money once.",
+   "caps": "THE SCAMMERS *DO | NOT JUST *TAKE | MONEY *ONCE",
+   "scene": {
+    "type": "stack",
+    "prop": "bill",
+    "on": "scammers",
+    "big": "REPEATED",
+    "label": "DRAINED"
+   }
+  },
+  {
+   "text": "They sell your data on secret online forums.",
+   "caps": "THEY *SELL YOUR | DATA ON *SECRET | ONLINE *FORUMS",
+   "scene": {
+    "type": "travel",
+    "prop": "key",
+    "on": "data",
+    "label": "TO DARK WEB"
+   }
+  },
+  {
+   "text": "Which means new fake charges keep popping up.",
+   "caps": "WHICH MEANS *NEW | FAKE *CHARGES | KEEP POPPING *UP",
+   "scene": {
+    "type": "chart",
+    "on": "charges",
+    "values": [
+     10,
+     45,
+     90
+    ],
+    "effect": "up",
+    "big": "+900%",
+    "label": "FRAUD"
+   }
+  },
+  {
+   "text": "Millions of drivers got these exact texts this year.",
+   "caps": "MILLIONS OF *DRIVERS | GOT THESE *EXACT | TEXTS THIS *YEAR",
+   "scene": {
+    "type": "map",
+    "prop": "phone",
+    "on": "drivers",
+    "where": "center",
+    "big": "NATIONWIDE",
+    "label": "TARGETS"
+   }
+  },
+  {
+   "text": "Yet most victims never even used that road!",
+   "caps": "YET MOST *VICTIMS | NEVER EVEN *USED | THAT *ROAD",
+   "scene": {
+    "type": "react",
+    "prop": "car",
+    "on": "victims",
+    "mood": "smirk",
+    "label": "NO CAR?"
+   }
+  },
+  {
+   "text": "Automated bots blast thousands of messages every minute.",
+   "caps": "AUTOMATED *BOTS | BLAST *THOUSANDS | OF MESSAGES *EVERY | *MINUTE.",
+   "scene": {
+    "type": "timer",
+    "prop": "phone",
+    "on": "bots",
+    "labels": [
+     "1 MINUTE",
+     "10,000 TEXTS"
+    ],
+    "exit": true
+   }
+  },
+  {
+   "text": "So how do you spot this sneaky toll trick?",
+   "caps": "SO HOW *DO | YOU SPOT *THIS | SNEAKY TOLL *TRICK",
+   "scene": {
+    "type": "think",
+    "prop": "question",
+    "on": "trick",
+    "mood": "think",
+    "label": "THE TRICK"
+   }
+  },
+  {
+   "text": "Real agencies never text links for unpaid bills.",
+   "caps": "REAL *AGENCIES | NEVER TEXT *LINKS | FOR UNPAID *BILLS",
+   "scene": {
+    "type": "versus",
+    "prop": "phone",
+    "prop2": "letter",
+    "on": "bills",
+    "label": "FAKE TEXT",
+    "label2": "REAL MAIL"
+   }
+  },
+  {
+   "text": "They always send an official paper invoice instead.",
+   "caps": "THEY ALWAYS *SEND | AN OFFICIAL *PAPER | INVOICE *INSTEAD",
+   "scene": {
+    "type": "travel",
+    "prop": "letter",
+    "on": "invoice",
+    "label": "BY MAIL"
+   }
+  },
+  {
+   "text": "So if a text demands quick cash, delete it.",
+   "caps": "SO IF *A | TEXT DEMANDS *QUICK | CASH, DELETE *IT",
+   "scene": {
+    "type": "danger",
+    "prop": "bill",
+    "on": "delete",
+    "label": "DELETE IT",
+    "crack": true
+   }
+  },
+  {
+   "text": "Never tap links inside random text messages.",
+   "caps": "NEVER *TAP | LINKS INSIDE *RANDOM | TEXT *MESSAGES",
+   "scene": {
+    "type": "phone",
+    "prop": "phone",
+    "on": "tap",
+    "labels": [
+     "Click link now!",
+     "BLOCKED"
+    ],
+    "label": "DO NOT TAP"
+   }
+  },
+  {
+   "text": "But what if you already clicked that link?",
+   "caps": "BUT WHAT *IF | YOU ALREADY *CLICKED | THAT *LINK",
+   "scene": {
+    "type": "think",
+    "prop": "phone",
+    "on": "clicked",
+    "mood": "smirk",
+    "label": "CLICKED?"
+   }
+  },
+  {
+   "text": "Freeze your credit card immediately to stay safe.",
+   "caps": "FREEZE YOUR *CREDIT | CARD *IMMEDIATELY | TO STAY *SAFE",
+   "scene": {
+    "type": "clue",
+    "prop": "lock",
+    "on": "card",
+    "label": "FREEZE CARD"
+   }
+  },
+  {
+   "text": "Before a five dollar toll text steals your savings!",
+   "caps": "BEFORE A *FIVE | DOLLAR TOLL *TEXT | STEALS YOUR *SAVINGS",
+   "scene": {
+    "type": "outro",
+    "prop": "phone",
+    "on": "savings",
+    "exit": true
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 64.706,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ }
+}
