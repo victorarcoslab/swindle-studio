@@ -1,0 +1,37 @@
+{
+ "nome": "Swindle Street",
+ "nicho": "how real scams work, so viewers spot the next one",
+ "formato": "one real, common scam type explained step by step (how the bait works, the trick, the red flag) and how to protect yourself. No real victims' names.",
+ "cenas": [
+  "phone",
+  "danger",
+  "versus",
+  "timer",
+  "number",
+  "stack",
+  "think",
+  "travel",
+  "react"
+ ],
+ "props": [
+  "phone",
+  "letter",
+  "card",
+  "moneybag",
+  "lock",
+  "key",
+  "mask",
+  "coin",
+  "bill",
+  "house"
+ ],
+ "categoria": 27,
+ "hashtags": [
+  "#scam",
+  "#scamalert",
+  "#swindlestreet"
+ ],
+ "ideias": "Examples of the kind: the fake toll text, the grandparent scam, gift card refunds.",
+ "voz": "am_michael",
+ "evitar": []
+}
