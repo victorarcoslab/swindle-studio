@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-10",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-10T00:19:53+00:00",
+ "title": "The remote job that pays you before it steals your savings",
+ "topic": "How fake job task scams build trust with real payouts",
+ "duration": 650.7,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "529.75: The on-screen text shows '$7,20' which contradicts the narration and frame 431.95, which both specify the amount as $7,200."
+  ]
+ },
+ "words": 1640,
+ "minutos_de_maquina": 36.7,
+ "video_id": "fG2ZDC2nk_Q",
+ "url": "https://youtu.be/fG2ZDC2nk_Q",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
