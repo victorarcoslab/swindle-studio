@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-11",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-11T09:45:53+00:00",
+ "title": "How a Friendly Wrong Number Text Steals Life Savings",
+ "topic": "Wrong number text scams leading to pig butchering crypto traps",
+ "duration": 662.6,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "639.10: empty frame missing the main character"
+  ]
+ },
+ "words": 1637,
+ "minutos_de_maquina": 32.9,
+ "video_id": "DwbxI68FlVY",
+ "url": "https://youtu.be/DwbxI68FlVY",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
