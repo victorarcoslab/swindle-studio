@@ -1,9 +1,24 @@
 {
  "date": "2026-12-12",
  "canal": "Swindle Street",
- "status": "erro",
- "at": "2026-12-12T10:09:26+00:00",
- "etapa": "roteiro",
- "erro": "RuntimeError: não saiu um tema novo em 3 tentativas: Give exactly 7 chapters.",
- "minutos_de_maquina": 6.3
+ "status": "publicado",
+ "at": "2026-12-12T22:39:44+00:00",
+ "title": "Why replying to a wrong number text is a dangerous trap",
+ "topic": "How polite replies to wrong-number texts lead to crypto traps",
+ "duration": 733.5,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "9.15: Visual 'MONTH 1' contradicts the narration stating 'three quiet months'",
+   "137.25: Character asset is broken, showing the internal skeleton rig instead of the character model",
+   "484.95: Character asset is broken, showing the internal skeleton rig instead of the character model",
+   "558.15: Clock showing '2 HOURS' contradicts the multi-week timeline of the scam described in the narration"
+  ]
+ },
+ "words": 1700,
+ "minutos_de_maquina": 30.9,
+ "video_id": "9ESmqBK89Qg",
+ "url": "https://youtu.be/9ESmqBK89Qg",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
 }
