@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-12",
+ "canal": "Swindle Street",
+ "status": "erro",
+ "at": "2026-12-12T06:35:23+00:00",
+ "etapa": "roteiro",
+ "erro": "RuntimeError: roteiro com 1913 palavras, fora de 1300-1728",
+ "minutos_de_maquina": 6.5
+}
