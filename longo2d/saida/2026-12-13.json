@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-13",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-13T05:15:38+00:00",
+ "title": "How a Fake Holiday Villa Glitch Drained $2,200",
+ "topic": "How fake travel booking sites steal holiday savings",
+ "duration": 668.0,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "375.75: character asset is duplicated in the frame"
+  ]
+ },
+ "words": 1829,
+ "minutos_de_maquina": 26.5,
+ "video_id": "fBQY0XFX_xk",
+ "url": "https://youtu.be/fBQY0XFX_xk",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
