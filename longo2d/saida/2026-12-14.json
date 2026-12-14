@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-14",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-14T04:26:18+00:00",
+ "title": "How to spot the moving scam that holds your furniture hostage",
+ "topic": "How rogue moving company scams hold possessions hostage for cash",
+ "duration": 713.3,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "222.50: garbled text 'DAVID THE FORMAL'",
+   "311.50: misspelled text 'CASUALLY LIT' (should be 'LIST')",
+   "685.30: label 'ESTIMATE' is too small and overlaps the icon"
+  ]
+ },
+ "words": 1736,
+ "minutos_de_maquina": 32.4,
+ "video_id": "YybjZgXnX8I",
+ "url": "https://youtu.be/YybjZgXnX8I",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
