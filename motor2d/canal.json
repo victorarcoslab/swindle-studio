@@ -1,8 +1,9 @@
 {
  "nome": "Swindle Street",
  "nicho": "how real scams work, so viewers spot the next one",
- "formato": "one real, common scam type explained step by step (how the bait works, the trick, the red flag) and how to protect yourself. No real victims' names.",
+ "formato": "'What happens if you...?' about ONE everyday action that opens the door to a real, common scam (answering a wrong-number text, scanning a sticker QR code, calling the number on a pop-up, reading a code aloud): follow step by step what the scammer does next (minute 1, hour 1, day 3), the one red flag, and how to stay safe. No real victims' names.",
  "cenas": [
+  "hook",
   "phone",
   "danger",
   "versus",
@@ -76,5 +77,21 @@
     2
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 is the viewer doing the small action ('You get a text from a number you don't know.'); scene 1 is the phone or the object itself (phone, or hook with action 'show').",
+  "titulos": [
+   "What Happens If You Reply to a Wrong Number?",
+   "What Happens If You Scan a Random QR Code?",
+   "What Happens If You Call a Pop-Up Number?"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "exposed",
+   "how scammers",
+   "steal your"
+  ],
+  "fora": "everyday money habits and investing, psychology effects, company histories"
  }
 }
