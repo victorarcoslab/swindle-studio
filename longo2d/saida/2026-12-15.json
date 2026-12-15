@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-15",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-15T10:50:56+00:00",
+ "title": "How a Fake Tech Support Pop-Up Drains Your Bank Account",
+ "topic": "How fake tech support pop-ups and remote access steal savings",
+ "duration": 718.1,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ },
+ "words": 1865,
+ "minutos_de_maquina": 40.0,
+ "video_id": "I5fuwZoxers",
+ "url": "https://youtu.be/I5fuwZoxers",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
