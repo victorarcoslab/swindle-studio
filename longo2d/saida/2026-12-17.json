@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-17T00:57:47+00:00",
+ "title": "The 4 Toll Text Scam That Cleans Out Bank Accounts",
+ "topic": "How urgent toll billing texts steal credit card credentials",
+ "duration": 653.3,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "24.45: Narration states the balance dropped from $3,450 to $2,195, but the graphic shows a generic 'Checking Account' label without the specific figures mentioned.",
+   "383.05: Narration mentions Elena's 'budgeted weekend grocery run', but the on-screen text lists 'RENT' and 'GROCERIES', which contradicts the specific context of the grocery run mentioned in the script.",
+   "611.25: The frame contains a placeholder text 'STOLEN FUNDS' which appears to be a production artifact or broken frame."
+  ]
+ },
+ "words": 1491,
+ "minutos_de_maquina": 17.8,
+ "video_id": "WpU0BQV4WwE",
+ "url": "https://youtu.be/WpU0BQV4WwE",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
