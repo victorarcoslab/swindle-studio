@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-18",
+ "canal": "Swindle Street",
+ "status": "publicado",
+ "at": "2026-12-18T18:09:16+00:00",
+ "title": "The Student Loan Relief Trap: Why David Lost $700",
+ "topic": "How fake government student loan debt relief scams steal thousands",
+ "duration": 769.2,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "48.00: Blank white graphic container with missing visual artwork."
+  ]
+ },
+ "words": 1721,
+ "minutos_de_maquina": 65.7,
+ "video_id": "JOONjV5kPGQ",
+ "url": "https://youtu.be/JOONjV5kPGQ",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
